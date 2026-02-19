@@ -1,0 +1,4 @@
+streamit
+numpy
+matplotlib
+scipy
